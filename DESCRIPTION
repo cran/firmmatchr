@@ -1,0 +1,19 @@
+Package: firmmatchr
+Title: Robust Probabilistic Matching for German Company Names
+Version: 0.1.2
+Authors@R: person("Giulian", "Etingin-Frati", email = "etingin-frati@kof.ethz.ch", role = c("aut", "cre"))
+Description: A pipeline for matching messy company name strings against a clean dictionary (e.g., 'Orbis').
+    Implements a cascading strategy: Exact -> Fuzzy ('zoomerjoin') -> 'FTS5' ('SQLite') -> Rarity Weighted.
+    References: Beniamino Green (2025) <https://beniamino.org/zoomerjoin/>; <https://www.sqlite.org/fts5.html>.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+Imports: data.table, stringi, stringdist, zoomerjoin, DBI, RSQLite,
+        cli, progressr, httr, jsonlite, glue, purrr, readr, dplyr
+Suggests: testthat
+NeedsCompilation: no
+Packaged: 2026-02-08 23:26:30 UTC; giulianetinginfrati
+Author: Giulian Etingin-Frati [aut, cre]
+Maintainer: Giulian Etingin-Frati <etingin-frati@kof.ethz.ch>
+Repository: CRAN
+Date/Publication: 2026-02-11 19:50:07 UTC
