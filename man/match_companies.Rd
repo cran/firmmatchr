@@ -58,7 +58,8 @@ dictionary <- data.frame(
   company_name = c("BMW AG", "Siemens Aktiengesellschaft", "Commerzbank AG")
 )
 
-# Match companies
+# Match companies (uses multi-threaded Rust internals via zoomerjoin)
+\donttest{
 results <- match_companies(
   queries = queries,
   dictionary = dictionary,
@@ -69,4 +70,5 @@ results <- match_companies(
 )
 
 print(results)
+}
 }
